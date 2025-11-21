@@ -1,0 +1,6 @@
+pytest
+requests
+pytest-order
+pytest-xdist
+python-dateutil
+pytest-html
